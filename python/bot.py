@@ -140,7 +140,7 @@ def main():
         if dry:
             journal({"event": "dry_order", **body}); continue
         code, resp = api("/v1/orders", body)
-        ok = code in (200, 201)
+        ok = code in (200, 201, 202)
         if ok: st["fills"] += 1
         journal({"event": "order", "code": code, "ok": ok, **body,
                  "resp": str(resp)[:200]})
