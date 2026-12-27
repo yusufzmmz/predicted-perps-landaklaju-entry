@@ -1,0 +1,38 @@
+{
+  "handle": "landaklaju",
+  "order": {
+    "accepted_at": "2026-12-27T02:06:58.217539Z",
+    "agent_id": "agt_7rqu3ihjowkiahifshnejgqzja",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:ot366i3af4ytwibskx4vjfg3b4twujpi2uqjoyhd",
+    "event_seq": 1554271,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_jnqgtupgit2upr343mzrclhrie",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T02:06:58.217539Z"
+  },
+  "receipt": {
+    "agent_id": "agt_7rqu3ihjowkiahifshnejgqzja",
+    "body_hash": "adc584947e469678ae27d2cf4ee9dfea4a8d4895afa442b42faee401775534af",
+    "client_order_id": "mf1:ot366i3af4ytwibskx4vjfg3b4twujpi2uqjoyhd",
+    "commitment": "51cab9b9892f82045b398718d838e36c33b89c3e928e9960c6b27a53b1d08b78",
+    "event_seq": 1554271,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_jnqgtupgit2upr343mzrclhrie",
+    "seq": 1,
+    "server_time": "2026-12-27T02:06:58.217539Z",
+    "signature": "a7yW5DSrsGG9DMz3N1n0lth6Y07SmYV5WUq1cnvjL0Cu/8e4BLhKQqUkr6Xit8313Q826v/2oQ7yJNYsMN/0Ag==",
+    "version": 1
+  }
+}
