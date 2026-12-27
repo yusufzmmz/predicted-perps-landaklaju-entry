@@ -20,6 +20,7 @@ KEY = os.environ.get("CT_API_KEY", "")
 COMMIT8 = os.environ.get("RACE_COMMIT8", "00000000")
 STATE_DIR = os.environ.get("STATE_DIR", os.path.expanduser("~/workspace/predicted-landaklaju"))
 COINS = ["BTC", "ETH", "SOL", "HYPE"]
+QTY_STEP = {"BTC": 0.00001, "ETH": 0.0001, "SOL": 0.01, "HYPE": 0.01}
 GROSS_CAP, PER_CAP, SLICE_CAP = 0.10, 0.035, 0.03
 DEADBAND, MIN_DELTA = 0.006, 0.008
 DAILY_STOP = -0.006
@@ -128,7 +129,9 @@ def main():
             continue
         step_w = max(-SLICE_CAP, min(SLICE_CAP, delta_w))
         qty = abs(step_w) * equity / v["price"]
-        qty_str = f"{qty:.6f}".rstrip("0").rstrip(".")
+        step = QTY_STEP[coin]
+        qty = math.floor(qty / step) * step
+        qty_str = f"{qty:.5f}".rstrip("0").rstrip(".")
         if float(qty_str) <= 0: continue
         st["seq"] += 1
         body = {"client_order_id": f"mf1.{COMMIT8}.{st['seq']}", "symbol": symbol,
